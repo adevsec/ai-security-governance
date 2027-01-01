@@ -1,0 +1,7 @@
+SYNTHETIC REFERENCE INPUT — not original lab evidence.
+System: FILE01.
+Approved policy: Finance requesters may access FinanceRequests.
+Finance requesters must not access FinanceApprovals or HR.
+IT Infrastructure owns backup restoration. Security Operations owns centralized monitoring.
+Observed access: FinanceRequests allowed; FinanceApprovals denied; HR denied.
+Backup restoration testing: not performed. Centralized monitoring: not implemented.
